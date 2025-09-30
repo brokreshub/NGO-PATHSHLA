@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NGO Paathshala</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="nav-bar">
+    <div class="brand">NGO Pathshala</div>
+    <button class="nav-toggle" aria-label="toggle navigation">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="whatwedo-activities.html">What We Do & Activities</a></li>
+      <li><a href="membership-coreteam.html">Membership & Core Team</a></li>
+      <li><a href="resourcehub.html">Resource Hub</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="blogs.html">Blogs</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main -->
+  <main class="page-container">
+    <h1>Welcome to NGO Pathshala</h1>
+    <p>Your trusted partner for participatory social development, capacity building, and transformative change across India's NGO sector.</p>
+
+    <!-- Carousel -->
+    <div class="image-carousel">
+      <div class="carousel-container">
+        <!-- 12 unique images -->
+        <img src="imagesimage1.jpg" alt="Community Program" />
+        <img src="IMG-20250927-WA0118.jpg" alt="Workshop Session" />
+        <img src="WhatsApp Image 2025-09-27 at 12.28.48_c0a28c8c.jpg" alt="Training Activity" />
+        <img src="IMG-20250927-WA0120.jpg" alt="Awareness Campaign" />
+        <img src="images/459858863_27179688418311819_8116597624762242187_n.jpg" alt="Team Building" />
+        <img src="images/459940297_27179686994978628_8276391392438334934_n.jpg" alt="Rural Outreach" />
+        <img src="images/460026766_27179683598312301_2547877005448623359_n.jpg" alt="Health Camp" />
+        <img src="images/461759107_27444819788465346_3465973150300686421_n.jpg" alt="Fundraising Event" />
+        <img src="images/474609584_28741218738825438_6485605675689739195_n.jpg" alt="School Program" />
+        <img src="images/474610053_28741218612158784_489863877585244211_n.jpg" alt="Women Empowerment" />
+        <img src="images/474648363_28741218628825449_172383403594535618_n.jpg" alt="Child Education" />
+        <img src="images/474651028_28741190722161573_560891914800871608_n.jpg" alt="Environmental Drive" />
+
+        <!-- Duplicate 12 images for infinite scroll -->
+        <img src="imagesimage1.jpg" alt="Community Program" />
+        <img src="IMG-20250927-WA0118.jpg" alt="Workshop Session" />
+        <img src="WhatsApp Image 2025-09-27 at 12.28.48_c0a28c8c.jpg" alt="Training Activity" />
+        <img src="IMG-20250927-WA0120.jpg" alt="Awareness Campaign" />
+        <img src="images/459858863_27179688418311819_8116597624762242187_n.jpg" alt="Team Building" />
+        <img src="images/459940297_27179686994978628_8276391392438334934_n.jpg" alt="Rural Outreach" />
+        <img src="images/460026766_27179683598312301_2547877005448623359_n.jpg" alt="Health Camp" />
+        <img src="images/461759107_27444819788465346_3465973150300686421_n.jpg" alt="Fundraising Event" />
+        <img src="images/474609584_28741218738825438_6485605675689739195_n.jpg" alt="School Program" />
+        <img src="images/474610053_28741218612158784_489863877585244211_n.jpg" alt="Women Empowerment" />
+        <img src="images/474648363_28741218628825449_172383403594535618_n.jpg" alt="Child Education" />
+        <img src="images/474651028_28741190722161573_560891914800871608_n.jpg" alt="Environmental Drive" />
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 NGO Pathshala. All rights reserved.</p>
+  </footer>
+
+  <!-- Script for toggle -->
+  <script>
+    const navToggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    const navItems = document.querySelectorAll('.nav-links a');
+
+    // Toggle open/close
+    navToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    // Auto close on mobile when clicking a link
+    navItems.forEach(link => {
+      link.addEventListener('click', () => {
+        if (navLinks.classList.contains('open')) {
+          navLinks.classList.remove('open');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
